@@ -1,0 +1,37 @@
+# Reproducible intermediate files and rendered media
+/work/
+/render/
+/assets/
+*.mp4
+*.mov
+*.mov.tmp
+*.mkv
+*.webm
+*.avi
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ttf
+*.ttc
+*.otf
+
+# Local environments, editors and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+*.log
+Thumbs.db
+.DS_Store
